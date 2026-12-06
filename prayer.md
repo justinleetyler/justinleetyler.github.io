@@ -473,17 +473,35 @@ A God-revealing light to the non-Jewish nations,
 
 *Officiant*  God, make a fresh start in me,
 
-*Officiant*  Breathe holiness in me. [^19]
+*People* Breathe holiness in me. [^19]
 
-*The Prayer of Jesus may be said here if not said previously*
+*Officiant*  Pray for Jerusalem’s peace! (Ps. 122:6)
 
-*Then follows the Suffrages*
+*People* Prosperity to all you Jerusalem-lovers!
 
-*The Officiant may then conclude with one of the following*
+*Officiant* Help us again, God of our help;
 
-*Officiant*  Blessed is God! 
+*People* don’t hold a grudge against us forever.
 
-*People* What a blessing he is! [^05]
+*Officiant* Give the gift of wise rule to the king, O God, (Ps. 72:1)
+
+*People* the gift of just rule to the crown prince.
+
+*Officiant* Get your priests all dressed up in justice; (Psalm 132:9)
+
+*People* Prompt your worshipers to sing this prayer
+
+*Officiant* Save your people (Psalm 28:9)
+
+*People* and bless your heritage.
+
+*If any desire the Prayers of the Congregation, the Notes are to be read here by the Minister, and to be followed by the appropriate Prayers or Thanksgivings.*
+
+*Officiant* Thank God! And why?
+
+*People* Because he’s good, because his love lasts.
+
+*Officiant*  The amazing grace of the Master, Jesus Christ, the extravagant love of God, the intimate friendship of the Holy Spirit, be with all of you. *(2 Cor. 13:14)*
 
 ---
 
