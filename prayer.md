@@ -17,7 +17,7 @@ Deep honor and bright glory to the King of All Time--
 
 *A reading*
 
-Jesus said, "'Love the Lord your God with all your passion and prayer and intelligence.' This is the most important, the first on any list. But there is a second to set alongside it: 'Love others as well as you love yourself.' These two commands are pegs; everything in God’s Law and the Prophets hangs from them." *Matt. 22:37-40*
+What a God we have! And how fortunate we are to have him, this Father of our Master Jesus! Because Jesus was raised from the dead, we’ve been given a brand-new life and have everything to live for, including a future in heaven—and the future starts now! *1 Peter 1:3-4*
 
 *A hymn or canticle may be used*
 
@@ -40,15 +40,9 @@ He embraced his chosen child, Israel;
 It’s exactly what he promised,
     beginning with Abraham and right up to now. *Lk. 1:46-55*
 
-*The Mystery of Faith may be said.*
+*The Great Commandment may be said.*
 
-That there’s one God and only one, and one Priest-Mediator between God and us—Jesus, who offered himself in exchange for everyone held captive by sin, to set them all free. 
-He appeared in a human body,
-    was proved right by the invisible Spirit,
-        was seen by angels.
-He was proclaimed among all kinds of peoples,
-    believed in all over the world,
-        taken up into heavenly glory. *1 Ti. 3:14-16*
+Jesus said, "The first in importance is, 'Listen, Israel: The Lord your God is one; so love the Lord God with all your passion and prayer and intelligence and energy.' And here is the second: 'Love others as well as you love yourself.' There is no other commandment that ranks with these." *Mk. 12:27-29*
 
 *Prayers may be offered for ourselves and others.*
 
@@ -288,6 +282,52 @@ Keep us safe from ourselves and the Devil.
 
 ## Common Prayer
 
+*At the beginnings the Minister shall read one or more of the following sentences:*
+
+God is in his holy Temple! Quiet everyone—a holy silence. Listen! *Hab. 2:20*
+
+If a bad person turns away from his bad life and starts living a good life, a fair life, he will save his life. *Ezekiel 18:26*
+
+Heart-shattered lives ready for love don’t for a moment escape God’s notice. *Psalm 51:17*
+
+Change your life, not just your clothes. Come back to God, your God. And here’s why: God is kind and merciful. He takes a deep breath, puts up with a lot. *Joel 2:13*
+
+These are the words in my mouth; these are what I chew on and pray. Accept them when I place them on the morning altar, O God, my Altar-Rock, God, Priest-of-My-Altar. *Psalm 19:14*
+
+Change your life. God’s kingdom is here. *Matthew 3:2*
+
+I’m going back to my father. I’ll say to him, Father, I’ve sinned against God, I’ve sinned before you. *Luke 15:18* 
+
+But the time is coming—it has, in fact, come—when what you’re called will not matter and where you go to worship will not matter. It’s who you are and the way you live that count before God. Your worship must engage your spirit in the pursuit of truth.  *John 4:23-24*
+
+*The Minister shall say shall say*
+
+If we claim that we’re free of sin, we’re only fooling ourselves. A claim like that is errant nonsense. On the other hand, if we admit our sins—simply come clean about them—he won’t let us down; he’ll be true to himself. He’ll forgive our sins and purge us of all wrongdoing. If we claim that we’ve never sinned, we out-and-out contradict God - make a liar out of him. A claim like that only shows off our ignorance of God. *1 John 1:8-10*
+
+*A General Confession to be said by the Minister and People*
+
+Take away our sin, accept our confession. Receive as restitution our repentant prayers. Assyria won't save us; horses won’t get us where we want to go. We'll never again say 'our god' to something we’ve made or made up. You’re our last hope. Is it not true that in you the orphan finds mercy? *Hos. 14:2-3*
+
+*The Minister then says*
+
+God says, "I've wiped the slate of all your wrongdoings. There's nothing left of your sins. Come back to me, come back. I've redeemed you." *Isa. 44:6,22*
+
+*Then the Minister with the People shall say the Prayer of Jesus*
+
+Our Father in heaven,
+Reveal who you are.
+Set the world right;
+Do what's best—
+    as above, so below.
+Keep us alive with three square meals.
+Keep us forgiven with you and forgiving others.
+Keep us safe from ourselves and the Devil.
+You’re in charge!
+You can do anything you want!
+You’re ablaze in beauty!
+    Yes. Yes. Yes.
+*Matthew 6:7-13*
+
 **The Invitatory and Psalter**
 
 *All stand*
@@ -304,7 +344,9 @@ Keep us safe from ourselves and the Devil.
  
 *People* Just to speak his name is praise! [^12]
 
-*Then follows one of the Invitatory Psalms, Venite or Cantate Domino.*
+*Then follows one of the following Anthems:*
+
+*In the morning, the Venite*
 
  Come, let’s shout praises to God,
     raise the roof for the Rock who saved us!
@@ -321,7 +363,7 @@ So come, let us worship: bow before him,
 Oh yes, he’s our God,
     and we’re the people he pastures, the flock he feeds. [^13]
 
-*or*
+*or in the evening, the Cantate Domino*
 
 Sing to God a brand-new song.
 He’s made a world of wonders!
@@ -433,21 +475,7 @@ A God-revealing light to the non-Jewish nations,
 
 *Officiant*  Breathe holiness in me. [^19]
 
-
-*Officiant and People*
-
-Our Father in heaven,
-Reveal who you are.
-Set the world right;
-Do what's best-
-  as above, so below.
-Keep us alive with three square meals.
-Keep us forgiven with you and forgiving others.
-Keep us safe from ourselves and the Devil.
-You're in charge!
-You can do anything you want!
-You’re ablaze in beauty!
-  Yes. Yes. Yes. [^03]
+*The Prayer of Jesus may be said here if not said previously*
 
 *Then follows the Suffrages*
 
